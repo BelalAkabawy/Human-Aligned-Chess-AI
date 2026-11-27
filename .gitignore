@@ -1,0 +1,38 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Raw and processed datasets
+/data/
+*.bin
+*.pgn
+*.pgn.zst
+*.pgn.gz
+
+# Duplicate report packages
+/report_package/
+research_report_package.zip
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Additional exclusions
+tools/stockfish.exe
+runs/personalization_player2/
+runs/stockfish_personalized_comparison_progress/
+runs/personalization_auto/
+runs/personalization_pgn/

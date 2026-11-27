@@ -1,0 +1,5 @@
+torch>=2.2
+numpy>=1.26
+python-chess>=1.999
+zstandard>=0.22
+pytest>=8.0

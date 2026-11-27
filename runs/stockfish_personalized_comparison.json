@@ -1,0 +1,312 @@
+{
+  "checkpoint_sha256": "5c939121cef92a8b6b63ace5846c3311aa0ede812ad0d4322132c052fb4f6772",
+  "engine": {
+    "id": {
+      "name": "Stockfish 19",
+      "author": "the Stockfish developers (see AUTHORS file)"
+    },
+    "sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+    "options": {
+      "Threads": 1,
+      "Hash": 32,
+      "Skill Level": 20,
+      "UCI_LimitStrength": false
+    },
+    "nodes": 10000,
+    "multipv": 3
+  },
+  "sample": {
+    "seed": 42,
+    "players": 10,
+    "samples_per_player": 300,
+    "method": "uniform decisions without replacement within each target_test; equal player weights",
+    "adaptation_budget": 100
+  },
+  "overall": {
+    "decisions": 3000,
+    "games": 1277,
+    "random_expected": {
+      "top1": 0.05965260712647182,
+      "top3": 0.16212448804608212
+    },
+    "stockfish": {
+      "top1": 0.39966666666666667,
+      "top3": 0.6716666666666666
+    },
+    "population": {
+      "top1": 0.437,
+      "top3": 0.716
+    },
+    "personalized": {
+      "top1": 0.441,
+      "top3": 0.7173333333333334
+    }
+  },
+  "macro": {
+    "random_expected": {
+      "top1": 0.059652607126471816,
+      "top3": 0.16212448804608212
+    },
+    "stockfish": {
+      "top1": 0.39966666666666667,
+      "top3": 0.6716666666666666
+    },
+    "population": {
+      "top1": 0.437,
+      "top3": 0.716
+    },
+    "personalized": {
+      "top1": 0.441,
+      "top3": 0.7173333333333333
+    }
+  },
+  "per_player": {
+    "P01": {
+      "decisions": 300,
+      "games": 197,
+      "random_expected": {
+        "top1": 0.061888009421568156,
+        "top3": 0.1689973615980378
+      },
+      "stockfish": {
+        "top1": 0.41333333333333333,
+        "top3": 0.6766666666666666
+      },
+      "population": {
+        "top1": 0.4533333333333333,
+        "top3": 0.72
+      },
+      "personalized": {
+        "top1": 0.44666666666666666,
+        "top3": 0.73
+      }
+    },
+    "P02": {
+      "decisions": 300,
+      "games": 81,
+      "random_expected": {
+        "top1": 0.05967302445376178,
+        "top3": 0.16068574002795202
+      },
+      "stockfish": {
+        "top1": 0.4,
+        "top3": 0.6433333333333333
+      },
+      "population": {
+        "top1": 0.49333333333333335,
+        "top3": 0.76
+      },
+      "personalized": {
+        "top1": 0.5133333333333333,
+        "top3": 0.76
+      }
+    },
+    "P03": {
+      "decisions": 300,
+      "games": 175,
+      "random_expected": {
+        "top1": 0.05457431649425502,
+        "top3": 0.15038961614943175
+      },
+      "stockfish": {
+        "top1": 0.44333333333333336,
+        "top3": 0.7133333333333334
+      },
+      "population": {
+        "top1": 0.4666666666666667,
+        "top3": 0.7533333333333333
+      },
+      "personalized": {
+        "top1": 0.48,
+        "top3": 0.7333333333333333
+      }
+    },
+    "P04": {
+      "decisions": 300,
+      "games": 148,
+      "random_expected": {
+        "top1": 0.056621689265682576,
+        "top3": 0.1565317344637144
+      },
+      "stockfish": {
+        "top1": 0.4033333333333333,
+        "top3": 0.6666666666666666
+      },
+      "population": {
+        "top1": 0.45,
+        "top3": 0.7333333333333333
+      },
+      "personalized": {
+        "top1": 0.45666666666666667,
+        "top3": 0.73
+      }
+    },
+    "P05": {
+      "decisions": 300,
+      "games": 106,
+      "random_expected": {
+        "top1": 0.059122645167882466,
+        "top3": 0.15236793550364738
+      },
+      "stockfish": {
+        "top1": 0.38,
+        "top3": 0.6666666666666666
+      },
+      "population": {
+        "top1": 0.44,
+        "top3": 0.7033333333333334
+      },
+      "personalized": {
+        "top1": 0.45,
+        "top3": 0.72
+      }
+    },
+    "P06": {
+      "decisions": 300,
+      "games": 157,
+      "random_expected": {
+        "top1": 0.05425893002259331,
+        "top3": 0.15944345673444663
+      },
+      "stockfish": {
+        "top1": 0.4166666666666667,
+        "top3": 0.6966666666666667
+      },
+      "population": {
+        "top1": 0.3566666666666667,
+        "top3": 0.68
+      },
+      "personalized": {
+        "top1": 0.37333333333333335,
+        "top3": 0.67
+      }
+    },
+    "P07": {
+      "decisions": 300,
+      "games": 46,
+      "random_expected": {
+        "top1": 0.057591067158083466,
+        "top3": 0.16110653480758375
+      },
+      "stockfish": {
+        "top1": 0.4033333333333333,
+        "top3": 0.65
+      },
+      "population": {
+        "top1": 0.4266666666666667,
+        "top3": 0.7
+      },
+      "personalized": {
+        "top1": 0.39,
+        "top3": 0.7066666666666667
+      }
+    },
+    "P08": {
+      "decisions": 300,
+      "games": 149,
+      "random_expected": {
+        "top1": 0.08309906563528643,
+        "top3": 0.20096386357252596
+      },
+      "stockfish": {
+        "top1": 0.36666666666666664,
+        "top3": 0.6533333333333333
+      },
+      "population": {
+        "top1": 0.43666666666666665,
+        "top3": 0.7266666666666667
+      },
+      "personalized": {
+        "top1": 0.4266666666666667,
+        "top3": 0.7366666666666667
+      }
+    },
+    "P09": {
+      "decisions": 300,
+      "games": 169,
+      "random_expected": {
+        "top1": 0.05030904127714682,
+        "top3": 0.14426045716477381
+      },
+      "stockfish": {
+        "top1": 0.37,
+        "top3": 0.6733333333333333
+      },
+      "population": {
+        "top1": 0.4533333333333333,
+        "top3": 0.7166666666666667
+      },
+      "personalized": {
+        "top1": 0.47,
+        "top3": 0.73
+      }
+    },
+    "P10": {
+      "decisions": 300,
+      "games": 49,
+      "random_expected": {
+        "top1": 0.059388282368458126,
+        "top3": 0.16649818043870773
+      },
+      "stockfish": {
+        "top1": 0.4,
+        "top3": 0.6766666666666666
+      },
+      "population": {
+        "top1": 0.3933333333333333,
+        "top3": 0.6666666666666666
+      },
+      "personalized": {
+        "top1": 0.4033333333333333,
+        "top3": 0.6566666666666666
+      }
+    }
+  },
+  "after_ply10": {
+    "decisions": 2586,
+    "games": 1170,
+    "random_expected": {
+      "top1": 0.06334179350930574,
+      "top3": 0.17049715160293658
+    },
+    "stockfish": {
+      "top1": 0.39597834493426143,
+      "top3": 0.6655065738592421
+    },
+    "population": {
+      "top1": 0.4234338747099768,
+      "top3": 0.7018561484918794
+    },
+    "personalized": {
+      "top1": 0.42691415313225056,
+      "top3": 0.7026295436968291
+    }
+  },
+  "clock_at_most_60s": {
+    "decisions": 114,
+    "games": 79,
+    "random_expected": {
+      "top1": 0.11441998290560261,
+      "top3": 0.3037862645062815
+    },
+    "stockfish": {
+      "top1": 0.3684210526315789,
+      "top3": 0.631578947368421
+    },
+    "population": {
+      "top1": 0.4473684210526316,
+      "top3": 0.7543859649122807
+    },
+    "personalized": {
+      "top1": 0.43859649122807015,
+      "top3": 0.7543859649122807
+    }
+  },
+  "notes": [
+    "Agreement with actual human moves, not playing strength.",
+    "Random is exact expected accuracy, not a sampled guess.",
+    "Stockfish uses nominal node budget and MultiPV; no probability distribution or NLL for engine.",
+    "Budget 100 chosen after earlier exploratory results; not independent confirmatory test.",
+    "Resume saves completed players, not partial players."
+  ]
+}
